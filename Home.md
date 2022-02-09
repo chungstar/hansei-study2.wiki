@@ -4,3 +4,4 @@
 + [3주차 진행상황](https://github.com/chungstar/hansei-study2/wiki/3%EC%A3%BC%EC%B0%A8-%EC%A7%84%ED%96%89%EC%83%81%ED%99%A9)<br>
 + [4주차 진행상황](https://github.com/chungstar/hansei-study2/wiki/4%EC%A3%BC%EC%B0%A8-%EC%A7%84%ED%96%89%EC%83%81%ED%99%A9)<br>
 + [5주차 진행상황](https://github.com/chungstar/hansei-study2/wiki/5%EC%A3%BC%EC%B0%A8-%EC%A7%84%ED%96%89%EC%83%81%ED%99%A9)<br>
++ [6주차 진행상황](https://github.com/chungstar/hansei-study2/wiki/6%EC%A3%BC%EC%B0%A8-%EC%A7%84%ED%96%89%EC%83%81%ED%99%A9)<br>
